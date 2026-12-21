@@ -18,7 +18,8 @@ export const logger = (req: Request, res: Response, next: NextFunction) => {
     } else if (typeof req.body === 'string') {
       body = req.body;
     } else {
-      body = JSON.stringify(req.body);
+      // Never write passwords to the log file
+      body = JSON.stringify(req.body, (key, value) => (key === 'password' ? '[REDACTED]' : value));
     }
   } catch (e) {
     body = 'Unserializable Body';

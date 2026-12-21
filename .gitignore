@@ -11,3 +11,8 @@ build/
 # system files
 .DS_Store
 Thumbs.db
+
+# generated logs (may contain request data)
+*.log
+log.txt
+keylog.txt
