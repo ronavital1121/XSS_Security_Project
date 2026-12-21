@@ -6,7 +6,7 @@ dist/
 build/
 
 # environment variables
-# backend/.env
+.env
 
 # system files
 .DS_Store
